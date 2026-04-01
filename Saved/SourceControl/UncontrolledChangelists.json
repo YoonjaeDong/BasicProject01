@@ -1,0 +1,37 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/Maps/PlayGround.umap",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BluePrint/BP_CHCharacter.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/KayKit/Adventurers/Assets/Materials/M_barbarian.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/Maps/PlayGround.umap",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/BluePrint/BP_CHCharacter.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/BluePrint/BP_CHPlayerState.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/BluePrint/BP_CHPlayerController.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/BluePrint/BP_CHGameState.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/BluePrint/BP_CHGameMode.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BluePrint/BP_CHGameMode.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/BluePrint/WBP_HUD.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BluePrint/WBP_HUD.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BluePrint/BP_CHGameState.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BluePrint/BP_CHPlayerController.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BluePrint/BP_CHPlayerState.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/BP_CHCharacter.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/BP_CHGameMode.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/BP_CHGameState.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/BP_CHPlayerController.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/BP_CHPlayerState.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/BluePrint/WBP_HUD.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/Input/Actions/IA_Move.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/Input/Actions/IA_Jump.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/Input/Actions/IA_Sprint.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/BasicProject/Input/IMC_Player.uasset",
+				"C:/Users/yjdon/Documents/Unreal Projects/BasicProject01/Content/Maps/Level1.umap"
+			]
+		}
+	]
+}
